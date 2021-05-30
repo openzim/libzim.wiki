@@ -1,1 +1,1 @@
-[![Packaging](https://repology.org/badge/vertical-allrepos/libzim.svg)](https://repology.org/project/libzim/versions)
+[![Packaging](https://repology.org/badge/vertical-allrepos/zimlib.svg)](https://repology.org/project/zimlib/versions)
